@@ -18,3 +18,5 @@ The `msys2::default` recipe and `node['msys2']` attributes have been removed. Se
 * [msys2_execute](documentation/msys2_execute.md)
 * [msys2_package](documentation/msys2_package.md)
 * [msys2_update](documentation/msys2_update.md)
+
+<!-- Temporary protected-file workflow smoke test. -->
