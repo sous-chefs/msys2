@@ -2,6 +2,13 @@
 
 This file is used to list changes made in each version of the msys2 cookbook.
 
+## [3.0.1](https://github.com/sous-chefs/msys2/compare/v3.0.0...v3.0.1) (2026-12-08)
+
+
+### Bug Fixes
+
+* **ci:** run the protected-file target check ([3b4a5b5](https://github.com/sous-chefs/msys2/commit/3b4a5b52e2f671b5f1d318e07b466602619c7f74))
+
 ## [3.0.0](https://github.com/sous-chefs/msys2/compare/v2.0.10...v3.0.0) (2026-06-30)
 
 
